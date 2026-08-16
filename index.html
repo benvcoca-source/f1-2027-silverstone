@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F1 2027 — Silverstone Trip</title>
+<meta name="description" content="The plan: three of us, one Grand Prix. Silverstone, July 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="nav-logo">F1<span>/</span>2027<span>/</span>SIL</div>
+    <ul class="nav-links">
+      <li><a href="#crew">Crew</a></li>
+      <li><a href="#seats">Seats</a></li>
+      <li><a href="#travel">Travel</a></li>
+      <li><a href="#itinerary">Itinerary</a></li>
+      <li><a href="#budget">Budget</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">≡</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="hero-bg"><img src="assets/car-front.jpg" alt="Formula 1 car, front view"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow">Fri 2 – Sun 4 Jul 2027 · Silverstone Circuit</div>
+    <h1 class="hero-title">BRITISH<br><span class="accent">GRAND PRIX.</span></h1>
+    <p class="hero-sub">Three of us. One Grand Prix. <strong>Toronto → London</strong> and <strong>San Diego → London</strong>, converging on Silverstone for four days of GA, fan zones, and way too much noise.</p>
+
+    <div class="tower" id="tower">
+      <div class="tower-cell">
+        <div class="tower-label"><span>Race Day</span><span class="dot"></span></div>
+        <div class="tower-digits" id="raceCountdown">
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Days</div></div>
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Hrs</div></div>
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Min</div></div>
+        </div>
+        <div class="tower-note">Target: Sun 4 Jul 2027 — race weekend not yet officially confirmed by Silverstone</div>
+      </div>
+      <div class="tower-cell">
+        <div class="tower-label"><span>Tickets On Sale</span><span class="dot"></span></div>
+        <div class="tower-digits" id="ticketCountdown">
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Days</div></div>
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Hrs</div></div>
+          <div class="digit-group"><div class="digit-num">--</div><div class="digit-cap">Min</div></div>
+        </div>
+        <div class="tower-note">Estimated: mid-Sept 2026, based on 2026's Sept 19 on-sale — exact date TBD</div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="kerb"></div>
+
+<!-- ================= CREW ================= -->
+<section class="section" id="crew">
+  <div class="wrap">
+    <div class="eyebrow">The Lineup</div>
+    <div class="section-head"><h2>Who's Racing</h2></div>
+    <div class="crew-grid">
+      <div class="crew-card">
+        <div class="crew-num">DRIVER 01</div>
+        <div class="crew-name">Ben</div>
+        <div class="crew-origin">Toronto, ON → LHR/LGW</div>
+        <span class="crew-tag">Home Race Organizer</span>
+      </div>
+      <div class="crew-card">
+        <div class="crew-num">DRIVER 02</div>
+        <div class="crew-name">Rod</div>
+        <div class="crew-origin">Toronto, ON → LHR/LGW</div>
+        <span class="crew-tag">Co-Pilot</span>
+      </div>
+      <div class="crew-card">
+        <div class="crew-num">DRIVER 03</div>
+        <div class="crew-name">Gus</div>
+        <div class="crew-origin">San Diego, CA → LHR</div>
+        <span class="crew-tag">Long Haul</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY SILVERSTONE ================= -->
+<section class="section">
+  <div class="wrap why">
+    <div class="why-copy">
+      <div class="eyebrow">The Venue</div>
+      <h2>Home Of British Racing.</h2>
+      <p>Silverstone hosted the very first Formula 1 World Championship race in 1950 and still delivers one of the loudest, most stacked weekends on the calendar — four days of on-track action, evening concerts, and a General Admission scene that's less "spectator" and more "festival."</p>
+      <p>2026 pulled a record <strong style="color:#f2f1ee">564,000</strong> fans through the gates across the weekend. We're going GA — no hospitality, no VIP — just grass banks, fences, and the best corners on the lap.</p>
+      <div class="why-stats">
+        <div class="why-stat"><b>5.891km</b><span>Lap Length</span></div>
+        <div class="why-stat"><b>18</b><span>Corners</span></div>
+        <div class="why-stat"><b>330km/h</b><span>Top Speed, Hangar Straight</span></div>
+        <div class="why-stat"><b>1950</b><span>First F1 World Champ. Race</span></div>
+      </div>
+    </div>
+    <div class="why-media">
+      <img src="assets/helmet.jpg" alt="Racing helmet">
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEATS ================= -->
+<section class="section" id="seats">
+  <div class="wrap">
+    <div class="eyebrow">Where We're Standing</div>
+    <div class="section-head">
+      <h2>Best Seats In<br>The House.</h2>
+      <p>GA and GA Plus only — no VIP, no hospitality. Every price below is 2026 reference pricing, tagged and waiting for Silverstone's actual 2027 release.</p>
+    </div>
+
+    <div class="seats-media">
+      <img src="assets/car-side.jpg" alt="Formula 1 car, side view">
+      <img src="assets/car-back.jpg" alt="Formula 1 car, rear view">
+    </div>
+
+    <div class="seats-grid">
+      <div class="seat-card">
+        <div class="seat-kind">General Admission</div>
+        <h3>Vale / Stowe Straight</h3>
+        <p>The biggest, most popular GA zone on site. Stowe exit through Vale, distant view to Club Corner. Best atmosphere on the lap — arrive by 6:30am on race day.</p>
+        <div class="price-tag">£269–419 <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">~10-15 min walk from Gate 1/19</div>
+      </div>
+      <div class="seat-card">
+        <div class="seat-kind">General Admission</div>
+        <h3>Stowe Corner</h3>
+        <p>Cars hit ~330km/h off Hangar Straight. A Silverstone classic — Mansell's pass on Piquet, 1987. Best pure-speed spectacle on the circuit.</p>
+        <div class="price-tag">£269–419 <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">Adjacent to Vale</div>
+      </div>
+      <div class="seat-card">
+        <div class="seat-kind">General Admission</div>
+        <h3>Copse Corner</h3>
+        <p>One of the fastest right-handers in F1, with a big trackside screen on site. Occasional brave overtakes. Best for qualifying's flying laps.</p>
+        <div class="price-tag">£269–419 <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">Near National Pits Straight</div>
+      </div>
+      <div class="seat-card">
+        <div class="seat-kind">General Admission</div>
+        <h3>Becketts / Maggotts</h3>
+        <p>Widely rated the single best GA viewing spot at Silverstone — an S-bend at maximum downforce. Less crowded than Vale.</p>
+        <div class="price-tag">£269–419 <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">~750m+ walk from Vale</div>
+      </div>
+      <div class="seat-card">
+        <div class="seat-kind plus">GA Plus Upgrade</div>
+        <h3>Copse Apex</h3>
+        <p>Elevated concrete terrace right at the apex. Best value paid upgrade — sold out early in 2026, buy the moment sales open.</p>
+        <div class="price-tag">£389 fixed <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">Reserved standing zone</div>
+      </div>
+      <div class="seat-card">
+        <div class="seat-kind plus">GA Plus Upgrade</div>
+        <h3>Luffield Corner</h3>
+        <p>Slower corner, more overtaking chances than the fast stuff. Solid backup if Copse Apex sells out first.</p>
+        <div class="price-tag">£389 fixed <span class="status">$$ 2026 REF — TBD 2027</span></div>
+        <div class="seat-meta">Reserved standing zone</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GETTING THERE ================= -->
+<section class="section" id="travel">
+  <div class="wrap">
+    <div class="eyebrow">Door To Track</div>
+    <div class="section-head"><h2>Getting There.</h2></div>
+
+    <div class="route">
+      <div class="route-origin">Toronto<small>Ben + Rod</small></div>
+      <div class="route-chain">
+        <div class="route-step">YYZ<small>Toronto</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">LHR/LGW<small>~7hr direct</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Euston<small>train/tube</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Milton Keynes<small>~30-55min</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Silverstone<small>shuttle, ~50min</small></div>
+      </div>
+    </div>
+
+    <div class="route">
+      <div class="route-origin">San Diego<small>Gus</small></div>
+      <div class="route-chain">
+        <div class="route-step">SAN<small>San Diego</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">LHR<small>~10.5hr direct (BA)</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Euston<small>train/tube</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Milton Keynes<small>~30-55min</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Silverstone<small>shuttle, ~50min</small></div>
+      </div>
+    </div>
+
+    <div class="route">
+      <div class="route-origin">Shuttle<small>Separate ticket</small></div>
+      <div class="route-chain">
+        <div class="route-step">£12–16<small>per person/day return</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">Book early<small>price rises closer to event</small></div>
+        <span class="route-arrow">→</span>
+        <div class="route-step">2min walk<small>to Gate 1 or Gate 19</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ITINERARY ================= -->
+<section class="section" id="itinerary">
+  <div class="wrap">
+    <div class="eyebrow">The Plan</div>
+    <div class="section-head"><h2>Thu → Mon.</h2></div>
+
+    <div class="day-tabs" id="dayTabs">
+      <button class="day-tab active" data-day="thu">Thu 1 Jul</button>
+      <button class="day-tab" data-day="fri">Fri 2 Jul</button>
+      <button class="day-tab" data-day="sat">Sat 3 Jul</button>
+      <button class="day-tab" data-day="sun">Sun 4 Jul</button>
+      <button class="day-tab" data-day="mon">Mon 5 Jul</button>
+    </div>
+
+    <div class="day-panel active" data-day="thu">
+      <div class="stop"><div class="stop-time">Morning</div><div><div class="stop-name">Arrive LHR / LGW</div><div class="stop-note">Toronto direct ~7hrs overnight; San Diego direct ~10.5hrs</div></div></div>
+      <div class="stop"><div class="stop-time">Afternoon</div><div><div class="stop-name">Train to Milton Keynes</div><div class="stop-note">Check into hotel/Airbnb base</div></div></div>
+      <div class="stop"><div class="stop-time">Evening</div><div><div class="stop-name">Pub dinner, settle in</div><div class="stop-note">Sort shuttle/train logistics for tomorrow</div></div></div>
+    </div>
+
+    <div class="day-panel" data-day="fri">
+      <div class="stop"><div class="stop-time">AM–PM</div><div><div class="stop-name">FP1 / FP2</div><div class="stop-note">Walk the lap — scout Vale, Stowe, Copse, Becketts</div></div></div>
+      <div class="stop"><div class="stop-time">Evening</div><div><div class="stop-name">Opening concert</div><div class="stop-note">Included in the GA ticket</div></div></div>
+    </div>
+
+    <div class="day-panel" data-day="sat">
+      <div class="stop"><div class="stop-time">Afternoon</div><div><div class="stop-name">Qualifying</div><div class="stop-note">Pick tomorrow's race-day spot based on today's scouting</div></div></div>
+      <div class="stop"><div class="stop-time">Evening</div><div><div class="stop-name">Fan zones + live music</div><div class="stop-note">Entertainment continues on site</div></div></div>
+    </div>
+
+    <div class="day-panel" data-day="sun">
+      <div class="stop"><div class="stop-time">6:30am</div><div><div class="stop-name">Gates open</div><div class="stop-note">Arrive early for a good Vale/Stowe spot</div></div></div>
+      <div class="stop"><div class="stop-time">Afternoon</div><div><div class="stop-name">RACE DAY</div><div class="stop-note">Stay through podium and the closing ceremony</div></div></div>
+      <div class="stop"><div class="stop-time">Evening</div><div><div class="stop-name">Celebration dinner</div><div class="stop-note">Back in town — expect a post-race exit bottleneck</div></div></div>
+    </div>
+
+    <div class="day-panel" data-day="mon">
+      <div class="stop"><div class="stop-time">Morning</div><div><div class="stop-name">Train back + flights home</div><div class="stop-note">Build in extra time before onward flights</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUDGET ================= -->
+<section class="section" id="budget">
+  <div class="wrap">
+    <div class="eyebrow">The Damage</div>
+    <div class="section-head">
+      <h2>Estimated Cost.</h2>
+      <p>Per person, Thu–Mon. Flights and hotels are live-search estimates; GA tickets are 2026 reference pricing. Full breakdown in the shared cost tracker.</p>
+    </div>
+    <div class="budget-grid">
+      <div class="budget-card">
+        <div class="budget-name">Ben</div>
+        <div class="budget-currency">CAD · Toronto</div>
+        <div class="budget-line"><span>Flight</span><span>$650–950</span></div>
+        <div class="budget-line"><span>GA Ticket</span><span>$506–788</span></div>
+        <div class="budget-line"><span>Stay + Transport + Meals</span><span>$630–1,077</span></div>
+        <div class="budget-total"><span>Total</span><span>~$2,517–3,546</span></div>
+      </div>
+      <div class="budget-card">
+        <div class="budget-name">Rod</div>
+        <div class="budget-currency">CAD · Toronto</div>
+        <div class="budget-line"><span>Flight</span><span>$650–950</span></div>
+        <div class="budget-line"><span>GA Ticket</span><span>$506–788</span></div>
+        <div class="budget-line"><span>Stay + Transport + Meals</span><span>$630–1,077</span></div>
+        <div class="budget-total"><span>Total</span><span>~$2,517–3,546</span></div>
+      </div>
+      <div class="budget-card">
+        <div class="budget-name">Gus</div>
+        <div class="budget-currency">USD · San Diego</div>
+        <div class="budget-line"><span>Flight</span><span>$850–1,150</span></div>
+        <div class="budget-line"><span>GA Ticket</span><span>$363–566</span></div>
+        <div class="budget-line"><span>Stay + Transport + Meals</span><span>$452–774</span></div>
+        <div class="budget-total"><span>Total</span><span>~$2,191–3,014</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA / FOOTER ================= -->
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow" style="justify-content:center">Lights Out, July 2027</div>
+    <h2>See You On The Grid.</h2>
+    <p>Ticket alerts, real prices, and the full itinerary live in the group's shared trip folder.</p>
+    <a class="btn" href="#crew">Back To Top</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; width:100%;">
+    <span>Fan-made trip page · Not affiliated with Formula 1, FOM, or Silverstone Circuits</span>
+    <span>Official tickets: <a href="https://www.silverstone.co.uk/events/formula-1-british-grand-prix" target="_blank" rel="noopener">silverstone.co.uk</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
